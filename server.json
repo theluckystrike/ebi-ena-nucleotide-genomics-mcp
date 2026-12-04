@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/ebi-ena-nucleotide-genomics-mcp",
+  "title": "EBI ENA Nucleotide Genomics MCP",
+  "description": "Zero-key EMBL-EBI European Nucleotide Archive sequencing studies, samples, genome assemblies, read runs, and taxonomy.",
+  "version": "1.0.1",
+  "repository": {
+    "url": "https://github.com/theluckystrike/ebi-ena-nucleotide-genomics-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/ebi-ena-nucleotide-genomics-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ebi-ena-nucleotide-genomics-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "ebi-ena-nucleotide-genomics-mcp",
+  "version": "1.0.1",
+  "description": "Zero-key EMBL-EBI European Nucleotide Archive (ENA) MCP server for sequencing studies, biological samples, genome assemblies, read runs, and taxonomy.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/ebi-ena-nucleotide-genomics-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/ebi-ena-nucleotide-genomics-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/ebi-ena-nucleotide-genomics-mcp/",
+  "bin": {
+    "ebi-ena-nucleotide-genomics-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "start": "node dist/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ebi",
+    "ena",
+    "nucleotide",
+    "genomics",
+    "sequencing",
+    "bioinformatics",
+    "cloudflare-workers"
+  ]
+}
